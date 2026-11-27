@@ -1,6 +1,6 @@
 # A Philosophy of Software Design — Notes & Python Examples
 
-Personal reading notes, key takeaways, red flags, and Python refactoring examples based on *A Philosophy of Software Design* (2nd Edition) by John Ousterhout.
+These are my personal reading notes, key takeaways, red flags, and Python refactoring examples based on *A Philosophy of Software Design* (2nd Edition) by John Ousterhout.
 
 ## Reading Progress
 
