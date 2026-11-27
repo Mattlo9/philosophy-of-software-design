@@ -14,7 +14,7 @@ Basically, the author mentions that this is not the definitive book on software 
 - One of the most important problems of computer science is problem decomposition
 
 ## Red Flags
-- *(None in this chapter, or add any that stand out)*
+- None in this chapter
 
 ## Personal Reflections
 - I think in software engineering there are concepts that aren't inherently good or bad, like design patterns. Maybe there are principles that apply to one language or project, but not to others
