@@ -4,7 +4,7 @@ These are my personal reading notes, key takeaways, red flags, and Python refact
 
 ## Reading Progress
 
-- [ ] [Chapter 1: Introduction](notes/01-introduction.md)
+- [x] [Chapter 1: Introduction](notes/01-introduction.md)
 - [ ] Chapter 2: The Nature of Complexity
 - [ ] Chapter 3: Working Code Isn't Enough
 - [ ] Chapter 4: Modules Should Be Deep
